@@ -16,8 +16,6 @@
 
 #define SIZE_MSG 10
 
-#define VERSION_2025
-
 /**
  * @brief Clase para el control del módulo reproductor MP3 FN-M16P (DFPlayer).
  * Se comunica mediante UART y permite el control asíncrono de la reproducción
@@ -56,11 +54,7 @@ private:
 public:
     DfPlayer(uint8_t usart, uint8_t portTx, uint8_t bitTx, uint8_t portRx, uint8_t bitRx);
 
-#ifdef VERSION_2025
-    void handlerDelPeriferico();
-#else
     void HandlerDelPeriferico();
-#endif
 
     bool isMP3_Available() const;
 
