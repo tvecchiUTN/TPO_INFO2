@@ -36,3 +36,5 @@ Si el microcontrolador hizo cambios sin necesidad de la interfaz grafica, envia 
 En caso de enviar un comando incorrecto, el microcontrolador nos envia un mensaje como: ['&', 'E', 'R', '#'] y se puede responder repitiendo el mensaje o, para mi lo mejor, no hacer nada.
 
 
+Al iniciar el proceso de comunicacion, el microcontrolador enviara el siguinte mensaje cada 1 segundo: ['&', '0', '4', '#'], los numeros fueron elegidos de manera arbitraria y no significan nada
+La interfaz grafica debe responder con ['&', 'O', 'K', '#'] para iniciar el proceso de comunicacion.
