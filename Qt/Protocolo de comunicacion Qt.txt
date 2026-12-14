@@ -1,0 +1,40 @@
+El protocolo de comunicación se basa de la siguiente manera:
+
+El tiene una longitud de 4 bytes compuesto de la siguiente manera:
+
+msg[0] = '&'
+msg[1] = cmd
+msg[2] = arg
+msg[3] = '#'
+
+Siendo:
+-> cmd: El comando que recibió o envia; Los comandos validos son: Si es de parte de los pulsadores es '0' ascci, si es de parte de la musica es '1' ascci y si es desde el microcontrolador hacia la interfaz grafica, se recibe el numero de piso como comando y el destino como argumento.
+-> arg: El argumento dado un determinado comando; Los argumentos validos son: Si es por parte de los pulsadores, el argumento es el piso seleccionado o botón presionado, lo mismo. Si es por parte de la musica, el orden es el siguiente: 
+PAUSAR = 0
+REPRODUCIR = 1
+SIGUIENTE = 2
+ANTERIOR = 3
+
+Por ejemplo:
+
+Se presiono un botón para seleccionar el piso en el Qt, desde PB hasta el piso 3, debo enviar: ['&', '0', 'PISO', '#']. Entonces los validos son:
+Piso PB seleccionado: ['&', '0', '0', '#']
+Piso P1 seleccionado: ['&', '0', '1', '#']
+Piso P2 seleccionado: ['&', '0', '2', '#']
+Piso P3 seleccionado: ['&', '0', '3', '#']
+
+Se presiono un botón del reproductor de musica, ya sea pausar, reproducir, siguiente o anterior, debo enviar['&', '1', 'MUSICA', '#']. Entonces los validos son:
+Se presiono el botón para pausar: ['&', '1', '0', '#']
+Se presiono el botón para reproducir: ['&', '1', '1', '#']
+Se presiono el botón para siguiente: ['&', '1', '2', '#']
+Se presiono el botón para anterior: ['&', '1', '3', '#']
+
+Si el microcontrolador hizo cambios sin necesidad de la interfaz grafica, envia el estado actual del ascensor:
+['&', 'PISO', 'DESTINO', '#'], siendo PISO y DESTINO valores desde 0 hasta 3, también en ascci
+
+
+En caso de enviar un comando incorrecto, el microcontrolador nos envia un mensaje como: ['&', 'E', 'R', '#'] y se puede responder repitiendo el mensaje o, para mi lo mejor, no hacer nada.
+
+
+Al iniciar el proceso de comunicacion, el microcontrolador enviara el siguinte mensaje cada 1 segundo: ['&', '0', '4', '#'], los numeros fueron elegidos de manera arbitraria y no significan nada
+La interfaz grafica debe responder con ['&', 'O', 'K', '#'] para iniciar el proceso de comunicacion.

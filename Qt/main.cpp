@@ -1,13 +1,25 @@
 #include "mainwindow.h"
-
+#include "dialogpuerto.h"
 #include <QApplication>
-#include <QSerialPort>
-#include <QSerialPortInfo>
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    MainWindow w;
-    w.show();
-    return a.exec();
+
+    // 1. Instanciamos la ventana de selección de puerto primero
+    DialogPuerto dialogoPuerto;
+
+    // 2. Ejecutamos el diálogo de forma modal (.exec() congela la ejecución hasta que se cierre)
+    if (dialogoPuerto.exec() == QDialog::Accepted) {
+        QSerialPort* puertoConectado = dialogoPuerto.obtenerPuertoSerial();
+
+        // 3. Si se eligió correctamente, abrimos la ventana principal del ascensor pasándole el puerto
+        MainWindow w(puertoConectado);
+        w.show();
+
+        return a.exec(); // Arranca el bucle principal de la app del ascensor
+    }
+
+    // Si el usuario cerró la ventana de puertos sin conectar, se cierra el programa
+    return 0;
 }

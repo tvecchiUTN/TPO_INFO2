@@ -20,7 +20,7 @@ extern volatile uint8_t PISO;
 
 // Trama que se envia
 // Byte 0: Inicio de la trama; &
-// Byte 1: Hacia donde apunta el mensaje; 0 para el ascensor, 1 para los pulsadores, 2 para la musica
+// Byte 1: Hacia donde apunta el mensaje; 0 para los pulsadores, 1 para la musica y 2 para el ascensor
 // Byte 2: Argumento: por ejemplo, el piso seleccionado o el comando para el MP3
 // Byte 3: Fin de la trama; #
 
@@ -42,7 +42,7 @@ bool descifrarMsg(uint8_t *msg)
     {
         return false;
     }
-    if ((msg[1] > '3') && ((msg[1] < '0'))) //Verificacion de comando
+    if ((msg[1] > '3') || ((msg[1] < '0'))) //Verificacion de comando
     {
         return false;
     }
@@ -86,7 +86,7 @@ void estado_esperandoRx(ESTADOS_COMUNICACION &state) //Estado esperando del prot
 
 void estado_paraMP3(ESTADOS_COMUNICACION &state)
 {
-    switch (msgRx[2]) //Veo el parametro recibido del mensaje
+    switch (msgRx[2] - '0') //Veo el parametro recibido del mensaje
     {
         case PAUSAR:
             reproductor.pause();
@@ -116,7 +116,7 @@ void estado_paraPulsador(ESTADOS_COMUNICACION &state) //Establezco el valor de d
 
 void estado_enviarDatos(ESTADOS_COMUNICACION &state) //Envio el estado actual del ascensor
 {
-    prepareMsg(msgTx, PISO, DESTINO);
+    prepareMsg(msgTx, PISO + '0', DESTINO + '0');
 
     comPC.Transmit(msgTx, sizeof(msgTx));
 
@@ -156,7 +156,7 @@ void init_COM_PC()
         return;
     }
 
-    prepareMsg(msgTx, COMANDO_INICIO, MAX_PISOS);
+    prepareMsg(msgTx, COMANDO_INICIO + '0', MAX_PISOS + '0');
     //Envio mi comando de inicio y de argumento la cantidad de pisos del ascensor
 
     //Si la comunicacion fue exitosa, me tiene que enviar lo siguiente:
