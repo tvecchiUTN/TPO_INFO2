@@ -156,7 +156,7 @@ void init_COM_PC()
         return;
     }
 
-    prepareMsg(msgTx, COMANDO_INICIO, MAX_PISOS);
+    prepareMsg(msgTx, COMANDO_INICIO + '0', MAX_PISOS + '0');
     //Envio mi comando de inicio y de argumento la cantidad de pisos del ascensor
 
     //Si la comunicacion fue exitosa, me tiene que enviar lo siguiente:

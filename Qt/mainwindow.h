@@ -21,14 +21,35 @@ class MainWindow : public QMainWindow
 
 public:
     // Modificamos el constructor para que reciba el nombre del puerto serie
-    MainWindow(QString puertoSerial, QWidget *parent = nullptr);
+    explicit MainWindow(QSerialPort* puertoSerial, QWidget *parent = nullptr);
     ~MainWindow();
 
+private slots:
+    void leerDatosSerial();
+
+    void enviarSeleccionPiso(int piso);
+
+    void enviarComandoMusica(char comandoMusica);
+
 private:
+    void procesarTrama(char cmd, char arg);
+
+    void actualizarInterfazAscensor();
+
+    QString formatearPiso(int piso) const;
+
     Ui::MainWindow *ui;
 
     //Declaro aqui el objeto que utilizaré para comunicarme
     //RECORDAR agregar la linea QT += serialport en el .pro
     QSerialPort *m_serial = nullptr;
+
+    QByteArray m_bufferRecepcion;
+
+    int m_pisoActual = 0;
+    int m_pisoDestino = 0;
+
+    QString m_estiloApagado;
+    QString m_estiloEncendido;
 };
 #endif // MAINWINDOW_H
