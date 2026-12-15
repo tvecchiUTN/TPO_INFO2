@@ -18,6 +18,8 @@ extern volatile uint8_t PISO;
 
 #define COMANDO_INICIO 0 //Comando utilizado al transmitir indicando que me quiero comunicar con la PC
 
+volatile bool cambioAnterior;
+
 // Trama que se envia
 // Byte 0: Inicio de la trama; &
 // Byte 1: Hacia donde apunta el mensaje; 0 para los pulsadores, 1 para la musica y 2 para el ascensor
@@ -77,9 +79,10 @@ void estado_esperandoRx(ESTADOS_COMUNICACION &state) //Estado esperando del prot
         }
     }
 
-    if(huboCambio) //Si hubo cambios
+    if(huboCambio != cambioAnterior) //Si hubo cambios
     {
-        huboCambio = false;
+        //huboCambio = false;
+        cambioAnterior = huboCambio;
         state = ENVIAR_DATOS;
     }
 }
@@ -138,6 +141,7 @@ void init_COM_PC()
 {
     if(!isTimer_inited) //Inicio el timer
     {
+        cambioAnterior = huboCambio;
         isTimer_inited = true;
         init_COMS.TimerStart(10, init_COM_PC, Timer::DEC);
     }

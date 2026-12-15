@@ -1,0 +1,22 @@
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Inputs.h:23:11:Inputs::~Inputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Inputs.h:23:11:virtual Inputs::~Inputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Outputs.h:50:11:Outputs::~Outputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Outputs.h:50:11:virtual Outputs::~Outputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\02-gpio/Gpio.h:80:3:Gpio::~Gpio()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\02-gpio/Gpio.h:80:3:virtual Gpio::~Gpio()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:3:1:DriverStepper::DriverStepper(uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t)	32	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:22:15:Gpio::error_t DriverStepper::getError() const	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:27:6:virtual void DriverStepper::HandlerDelPeriferico()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:42:6:void DriverStepper::freeMove()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:51:6:void DriverStepper::ticksMove(uint32_t)	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:60:6:void DriverStepper::setTicks(uint32_t)	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:68:6:void DriverStepper::setSteppDir(stepperDir_t)	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:83:6:void DriverStepper::toogleSteppDir()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:91:6:void DriverStepper::startDriver()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:97:6:void DriverStepper::stopDriver()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:103:6:void DriverStepper::digitalStart()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:111:6:void DriverStepper::digitalStop()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:119:6:void DriverStepper::enStart()	16	static
+../src/modulos/15-DriverStepper/DriverStepper.cpp:128:6:void DriverStepper::enStop()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\15-DriverStepper/DriverStepper.h:6:7:DriverStepper::~DriverStepper()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\15-DriverStepper/DriverStepper.h:6:7:virtual DriverStepper::~DriverStepper()	16	static

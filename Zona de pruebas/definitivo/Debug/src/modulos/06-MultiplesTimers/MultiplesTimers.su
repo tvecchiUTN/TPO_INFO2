@@ -1,0 +1,6 @@
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:7:1:MultiplesTimers::MultiplesTimers()	16	static
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:12:18:MultiplesTimers& MultiplesTimers::operator<<(Timer*)	16	static
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:21:18:MultiplesTimers& MultiplesTimers::operator<<(Timer&)	16	static
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:30:6:void MultiplesTimers::TmrEventosVencidos()	32	static
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:37:1:MultiplesTimers::~MultiplesTimers()	16	static
+../src/modulos/06-MultiplesTimers/MultiplesTimers.cpp:37:1:virtual MultiplesTimers::~MultiplesTimers()	16	static

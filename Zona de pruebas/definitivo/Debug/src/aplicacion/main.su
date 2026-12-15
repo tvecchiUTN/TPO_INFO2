@@ -1,0 +1,4 @@
+../src/aplicacion/main.cpp:9:6:void initMusic()	8	static
+../src/aplicacion/main.cpp:16:5:int main()	8	static
+../src/aplicacion/main.cpp:31:1:void __static_initialization_and_destruction_0()	8	static
+../src/aplicacion/main.cpp:31:1:cpp)	8	static

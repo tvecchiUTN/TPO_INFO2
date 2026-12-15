@@ -1,0 +1,13 @@
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Inputs.h:23:11:Inputs::~Inputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Inputs.h:23:11:virtual Inputs::~Inputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Outputs.h:50:11:Outputs::~Outputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\01-io/Outputs.h:50:11:virtual Outputs::~Outputs()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\02-gpio/Gpio.h:80:3:Gpio::~Gpio()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\02-gpio/Gpio.h:80:3:virtual Gpio::~Gpio()	16	static
+../src/aplicacion/inicializacion.cpp:52:6:void inicializacion()	8	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\16-DfPlayer/DfPlayer.h:30:7:DfPlayer::~DfPlayer()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\16-DfPlayer/DfPlayer.h:30:7:virtual DfPlayer::~DfPlayer()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\15-DriverStepper/DriverStepper.h:6:7:DriverStepper::~DriverStepper()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\15-DriverStepper/DriverStepper.h:6:7:virtual DriverStepper::~DriverStepper()	16	static
+../src/aplicacion/inicializacion.cpp:63:1:void __static_initialization_and_destruction_0()	40	static
+../src/aplicacion/inicializacion.cpp:63:1:cpp)	8	static

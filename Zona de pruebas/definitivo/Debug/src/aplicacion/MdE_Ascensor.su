@@ -1,0 +1,3 @@
+../src/aplicacion/MdE_Ascensor.cpp:32:6:void estado_quieto(ESTADOS_ASCENSOR&)	32	static
+../src/aplicacion/MdE_Ascensor.cpp:106:6:void estado_subir_bajar(ESTADOS_ASCENSOR&)	16	static
+../src/aplicacion/MdE_Ascensor.cpp:119:6:void MdE_Ascensor()	8	static

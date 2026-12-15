@@ -1,0 +1,31 @@
+../src/modulos/16-DfPlayer/DfPlayer.cpp:9:1:DfPlayer::DfPlayer(uint8_t, uint8_t, uint8_t, uint8_t, uint8_t)	56	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:23:6:virtual void DfPlayer::HandlerDelPeriferico()	40	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:53:6:bool DfPlayer::isMP3_Available() const	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:62:6:void DfPlayer::createMsg(uint8_t, uint8_t, uint8_t)	32	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:74:6:void DfPlayer::sendMsg()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:79:6:void DfPlayer::divideWord(uint16_t, uint8_t&, uint8_t&)	24	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:85:6:void DfPlayer::playNext()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:91:6:void DfPlayer::playPrev()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:97:6:void DfPlayer::playTrack(uint16_t)	40	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:105:6:void DfPlayer::increaseVol()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:111:6:void DfPlayer::decreaseVol()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:117:6:void DfPlayer::specify_Vol(uint8_t)	40	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:133:6:void DfPlayer::specify_EQ(typeEQ_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:139:6:void DfPlayer::specify_single_repe_pb(uint8_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:145:6:void DfPlayer::specify_pbDevice(playback_device_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:151:6:void DfPlayer::setSleep()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:157:6:void DfPlayer::reset()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:163:6:void DfPlayer::play()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:169:6:void DfPlayer::pause()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:175:6:void DfPlayer::specify_pbTrack_inFolder(uint8_t, uint8_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:181:6:void DfPlayer::setting_AudioAmp(uint8_t)	24	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:193:6:void DfPlayer::set_AllRepeat_pb(repeat_playback_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:199:6:void DfPlayer::specify_pb_folderMP3(uint16_t)	40	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:209:6:void DfPlayer::insertAdv(uint16_t)	40	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:219:6:void DfPlayer::stop(type_stop_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:232:6:void DfPlayer::specify_repeat_playback(uint8_t)	24	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:243:6:void DfPlayer::random()	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:249:6:void DfPlayer::set_repeat_current_track(repeat_track_t)	16	static
+../src/modulos/16-DfPlayer/DfPlayer.cpp:255:6:void DfPlayer::setDAC(bool)	24	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\16-DfPlayer/DfPlayer.h:30:7:DfPlayer::~DfPlayer()	16	static
+D:\Documentos\Descargas\testing\definitivo\src\modulos\16-DfPlayer/DfPlayer.h:30:7:virtual DfPlayer::~DfPlayer()	16	static

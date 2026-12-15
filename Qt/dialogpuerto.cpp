@@ -3,7 +3,7 @@
 #include <QSerialPortInfo>
 #include <QRandomGenerator>
 #include <QMessageBox>
-#include <algorithm>
+//#include <algorithm>
 #include <QSerialPort>
 #include <QEasingCurve>
 #include <QPoint>

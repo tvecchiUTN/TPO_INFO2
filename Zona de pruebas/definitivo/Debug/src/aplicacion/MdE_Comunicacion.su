@@ -1,0 +1,10 @@
+../src/aplicacion/MdE_Comunicacion.cpp:30:6:void prepareMsg(uint8_t*, uint8_t, uint8_t)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:39:6:bool descifrarMsg(uint8_t*)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:56:6:void estado_esperandoRx(ESTADOS_COMUNICACION&)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:87:6:void estado_paraMP3(ESTADOS_COMUNICACION&)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:111:6:void estado_paraPulsador(ESTADOS_COMUNICACION&)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:117:6:void estado_enviarDatos(ESTADOS_COMUNICACION&)	16	static
+../src/aplicacion/MdE_Comunicacion.cpp:137:6:void init_COM_PC()	8	static
+../src/aplicacion/MdE_Comunicacion.cpp:172:6:void MdE_Comunicacion()	8	static
+../src/aplicacion/MdE_Comunicacion.cpp:185:1:void __static_initialization_and_destruction_0()	8	static
+../src/aplicacion/MdE_Comunicacion.cpp:185:1:cpp)	8	static

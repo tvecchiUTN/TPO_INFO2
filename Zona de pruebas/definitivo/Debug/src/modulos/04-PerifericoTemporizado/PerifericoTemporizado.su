@@ -1,0 +1,4 @@
+../src/modulos/04-PerifericoTemporizado/PerifericoTemporizado.cpp:11:1:PerifericoTemporizado::PerifericoTemporizado()	16	static
+../src/modulos/04-PerifericoTemporizado/PerifericoTemporizado.cpp:15:6:void PerifericoTemporizado::AddPerifericoTemporizado(PerifericoTemporizado*)	16	static
+../src/modulos/04-PerifericoTemporizado/PerifericoTemporizado.cpp:21:1:PerifericoTemporizado::~PerifericoTemporizado()	16	static
+../src/modulos/04-PerifericoTemporizado/PerifericoTemporizado.cpp:21:1:virtual PerifericoTemporizado::~PerifericoTemporizado()	16	static
